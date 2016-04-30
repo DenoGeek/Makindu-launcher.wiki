@@ -6,3 +6,9 @@ Makindu launcher is a project targeted at free arrangement of your home screen o
 * An umbrella
 
 Use your icons to make the shape that you wish to appear on your home screen
+
+
+Makindu launcher provides different command views ,CPU monitos, a dock bar and a photo frame.
+You can add them under setting, or in the welcome page
+![Add hack views to your screen](https://github.com/DenoGeek/Makindu-launcher/blob/master/Screenshot_2015-12-26-22-45-01.png)
+
