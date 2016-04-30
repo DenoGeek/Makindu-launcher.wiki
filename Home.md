@@ -1,6 +1,6 @@
 Welcome to the Makindu-launcher wiki!
 
-<a href="https://github.com/DenoGeek/Makindu-launcher/DevLauncher.apk">Download</a>
+<a href="https://github.com/DenoGeek/Makindu-launcher/raw/master/DevLauncher.apk">Download</a>
 Makindu launcher is a project targeted at free arrangement of your home screen on any android device
 *  a flower
 * A tree
