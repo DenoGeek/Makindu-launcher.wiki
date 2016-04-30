@@ -12,3 +12,6 @@ Makindu launcher provides different command views ,CPU monitos, a dock bar and a
 You can add them under setting, or in the welcome page
 ![Add hack views to your screen](https://github.com/DenoGeek/Makindu-launcher/blob/master/Screenshot_2015-12-26-22-45-01.png)
 
+Clicking on the eye toggles the visibility of the hack view
+![Hack view settings](https://github.com/DenoGeek/Makindu-launcher/blob/master/Screenshot_2016-04-30-14-28-55.png)
+
